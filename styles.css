@@ -1,0 +1,13 @@
+:root { --max: 840px; --pad: 16px; --radius: 12px; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; line-height: 1.6; }
+header { background: #f6f6f6; padding: 40px 0; }
+.container { max-width: var(--max); margin: 0 auto; padding: 0 var(--pad); }
+nav a { margin-right: 12px; text-decoration: none; }
+h1, h2, h3 { line-height: 1.2; }
+.card { border: 1px solid #e5e5e5; padding: 16px; border-radius: var(--radius); }
+main { padding: 32px 0; display: grid; gap: 24px; }
+footer { padding: 24px 0; color: #666; }
+@media (min-width: 700px) {
+  #projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+}
